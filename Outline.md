@@ -9,4 +9,4 @@ In this sprint, the aim is to focus on the cross-hatching shader. Two different 
 
 ### Sprint 2: Cel-shading
 Duration = Weeks 7-9 <br>
-Ideally, two iterations of cel-shaders will be created to assist in building an understanding.
+This sprint focuses on developing a cel-shader that will complement the cross-hatch shader, to create one cohesive visual aesthetic. 
